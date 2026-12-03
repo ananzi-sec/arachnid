@@ -4,9 +4,9 @@ Signed release binaries for `arachnid`, the ANANZI local detection daemon and CL
 
 This repository holds releases only. The source is not public.
 
-## Install (Linux)
+## Install
 
-Download the tarball for your machine from [Releases](https://github.com/ananzi-sec/arachnid/releases/latest), then verify and install it:
+Download the tarball for your machine (macOS Apple silicon or Intel, Linux x86_64 or arm64) from [Releases](https://github.com/ananzi-sec/arachnid/releases/latest), then verify and install it:
 
 ```sh
 minisign -Vm arachnid-0.1.0-x86_64-unknown-linux-musl.tar.gz -p arachnid-minisign.pub
@@ -17,7 +17,9 @@ install -m 755 arachnid ~/.local/bin/arachnid
 arachnid --version
 ```
 
-macOS builds and a Homebrew tap are coming.
+On macOS, use the `apple-darwin` tarball and `shasum -a 256 -c SHA256SUMS`. The macOS binaries are not notarized: if a browser download is blocked, clear the quarantine flag after verifying with `xattr -d com.apple.quarantine arachnid`.
+
+A Homebrew tap is coming.
 
 ## Verify
 
