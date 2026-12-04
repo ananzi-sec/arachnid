@@ -6,7 +6,15 @@ This repository holds releases only. The source is not public.
 
 ## Install
 
-Download the tarball for your machine (macOS Apple silicon or Intel, Linux x86_64 or arm64) from [Releases](https://github.com/ananzi-sec/arachnid/releases/latest), then verify and install it:
+On macOS, install with Homebrew:
+
+```sh
+brew install ananzi-sec/tap/arachnid
+```
+
+The formula ([ananzi-sec/homebrew-tap](https://github.com/ananzi-sec/homebrew-tap)) pins each tarball by its SHA-256 from the signed `SHA256SUMS`.
+
+Or download the tarball for your machine (macOS Apple silicon or Intel, Linux x86_64 or arm64) from [Releases](https://github.com/ananzi-sec/arachnid/releases/latest), then verify and install it:
 
 ```sh
 minisign -Vm arachnid-0.1.0-x86_64-unknown-linux-musl.tar.gz -p arachnid-minisign.pub
@@ -18,8 +26,6 @@ arachnid --version
 ```
 
 On macOS, use the `apple-darwin` tarball and `shasum -a 256 -c SHA256SUMS`. The macOS binaries are not notarized: if a browser download is blocked, clear the quarantine flag after verifying with `xattr -d com.apple.quarantine arachnid`.
-
-A Homebrew tap is coming.
 
 ## Verify
 
