@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ananzi": {
+      "command": "arachnid",
+      "args": ["check-mcp"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ananzi",
+  "description": "Run the local ANANZI arachnid check from Claude Code: a read-only MCP tool, no network and no account.",
+  "version": "0.1.0",
+  "author": { "name": "ANANZI" },
+  "homepage": "https://docs.ananzi.dev/quickstart/",
+  "repository": "https://github.com/ananzi-sec/arachnid"
+}

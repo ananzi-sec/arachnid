@@ -1,0 +1,17 @@
+---
+description: Run the ANANZI check when asked to check the project with ANANZI
+alwaysApply: false
+---
+
+When the user asks to "run the ANANZI check" (or check the project with
+ANANZI), call the `ananzi_check` tool from the `ananzi` MCP server. Pass
+`paths` only if the user named files or folders.
+
+Report the result honestly:
+
+- If the tool says the check FAILED or did not run, say so with the reason; do
+  not call the code clean.
+- For each finding, give the file and line, why it matters and what to do.
+  Never print, guess or reconstruct the matched secret text.
+- With no findings, say "no findings for the rules checked" and mention what
+  was skipped. Never say the code is safe: this is detection, not prevention.
